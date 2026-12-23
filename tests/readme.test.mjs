@@ -25,5 +25,5 @@ test("the README gives the one install command", () => {
 
 test("the README gives the Claude Code plugin install", () => {
   assert.ok(readme.includes("/plugin marketplace add shahpahlevan/skills"));
-  assert.ok(readme.includes("/plugin install wordpress-agent-skills@shahpahlevan-skills"));
+  assert.ok(readme.includes("/plugin install shahpahlevan-skills@shahpahlevan-skills"));
 });
