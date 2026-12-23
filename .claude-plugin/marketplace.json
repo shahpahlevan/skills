@@ -8,9 +8,12 @@
   },
   "plugins": [
     {
-      "name": "wordpress-agent-skills",
+      "name": "shahpahlevan-skills",
       "source": "./",
       "description": "Skills for building and looking after WordPress sites with an AI agent: register a site, run WP-CLI safely, migrate a site, and check it is secure and ready before launch."
     }
-  ]
+  ],
+  "renames": {
+    "wordpress-agent-skills": "shahpahlevan-skills"
+  }
 }

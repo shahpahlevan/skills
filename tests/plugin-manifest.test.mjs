@@ -11,6 +11,13 @@ test("the plugin manifest lists exactly the skills in the skills folder", () => 
   assert.deepEqual([...listed].sort(), skills);
 });
 
+// An installed copy follows a rename only while the old name stays listed here.
+test("every past plugin name still leads to the current one", () => {
+  const { plugins: [{ name }], renames } = JSON.parse(readFileSync(join(repo, ".claude-plugin", "marketplace.json"), "utf8"));
+  assert.equal(name, manifest().name);
+  assert.equal(renames["wordpress-agent-skills"], name);
+});
+
 // Claude Code is the judge of a valid plugin; skip only where it is not installed (CI).
 const claude = spawnSync("claude", ["--version"], { encoding: "utf8" });
 test("Claude Code accepts the plugin and its marketplace", { skip: claude.status !== 0 && "claude CLI not installed" }, () => {

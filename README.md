@@ -29,7 +29,7 @@ In Claude Code, add all five as one plugin:
 
 ```text
 /plugin marketplace add shahpahlevan/skills
-/plugin install wordpress-agent-skills@shahpahlevan-skills
+/plugin install shahpahlevan-skills@shahpahlevan-skills
 ```
 
 ## Layout
